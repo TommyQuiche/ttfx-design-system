@@ -1,0 +1,4 @@
+# Downloaded market data
+data/*.csv
+
+__pycache__/
